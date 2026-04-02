@@ -1,0 +1,27 @@
+# 1 - Implementation Reality and Change Management: Why Most AI Fails (and it's not the model)
+
+We're here to talk about why most AI initiatives in healthcare don't deliver on their promise. It's rarely about the AI model itself. This module will unpack the real reasons for failure. We'll focus on implementation reality and change management. This is about ensuring your AI investments actually translate into tangible value.
+
+# 2 - The Implementation Gap: Evaluation vs. Reality — The Implementation Paradox
+
+Following up on that idea, we often see a significant gap between how AI is evaluated and what truly determines its success in the real world. What gets evaluated in a lab or a vendor demo is very different from what makes it work in practice. We're talking about the implementation paradox here. Model performance metrics and pilot results are important, but they don't tell the whole story. Real success hinges on workflow adoption, frontline staff trust, and how well the AI handles real-world variability. This gap is where many initiatives falter, and it's critical to understand why.
+
+# 3 - Framework 8: The 5 Common AI Implementation Failure Modes — A Warning System
+
+This brings us to Framework 8, which outlines the five common AI implementation failure modes. These aren't technical failures; they're organizational and leadership failures. We see the pilot-to-production gap, where a controlled pilot succeeds but production fails due to variability. There's also the governance vacuum, where no one owns AI performance post-go-live. Workflow mismatch means the model works, but it doesn't fit into daily operations. Data infrastructure failure occurs when live data feeds are incomplete. Finally, leadership disengagement means executive sponsors approve, then move on. Most AI initiatives fail because the organization wasn't ready, not because the model was bad. Understanding these modes is your warning system.
+
+# 4 - The Pilot-to-Production Reality Model: Three Phases of Risk and Leadership Role
+
+To navigate these failure modes, we introduce the Pilot-to-Production Reality Model. This model breaks down the AI journey into three distinct phases, each with its own risks and leadership roles. The pilot phase, weeks 1-12, is controlled, with motivated users and vendor presence. Here, leadership sponsors and champions, asking, 'Does it work here?' But the real risk begins in the scale phase, months 3-9, where variability increases and vendor presence decreases. Leadership must provide active governance, removing barriers. Finally, the sustain phase, month 9+, is business as usual, but with the risk of model drift. Leadership provides oversight, reviewing performance and making decommission decisions. Remember, a successful pilot is just the beginning of the risk, not the end.
+
+# 5 - Defining Success Before the Pilot: The Non-Negotiable Leadership Act
+
+Before any pilot begins, we must define what success looks like. This isn't just good practice; it's a non-negotiable leadership act. We need to establish clear, measurable metrics—both primary and secondary—and also define equity metrics to ensure fair performance across all subgroups. This means agreeing on minimum thresholds for scaling up, and critically, defining the failure criteria upfront. We need to know when to pause or stop, not just when to proceed. And we must name the decision authority for that final evaluation. This checklist must be complete before any pilot contract is executed. This proactive approach helps us navigate the risks we discussed earlier in the pilot-to-production model. Now, let's look at a specific risk that often derails even well-planned initiatives.
+
+# 6 - The Alert Fatigue Problem: A Specific and Serious Implementation Risk — The Cascade
+
+One of the most insidious risks in AI implementation is alert fatigue. This happens when clinicians are bombarded with a high volume of low-actionability predictions. Staff quickly develop reflexive override habits, leading to a dangerous cascade where clinically significant alerts are missed. Ultimately, the entire AI initiative can be suspended or abandoned. This problem directly stems from a lack of clear success metrics and failure criteria, which we just discussed. The critical leadership question here is: What is the expected alert volume per clinician per shift, and what workflow changes will support them in responding effectively? We need to answer this before we even think about go-live. Let's examine how these failure modes play out in real-world scenarios.
+
+# 7 - Case Track A & B: Implementation Reality Check — Applying the Failure Modes
+
+These two case tracks illustrate how implementation realities can quickly expose failure modes. In Case A, a scheduling AI pilot succeeded in one clinic, but the rollout to five clinics with varying EHR adoption created a significant pilot-to-production gap. The AI generated a daily risk list, but no one was assigned to review or act on it, creating a workflow mismatch. For Case B, a screening AI faced a workflow mismatch because referrals required a physician order, but no process existed for that hand-off. There was also a governance vacuum, with no named owner for equity monitoring. In both cases, the leadership action is clear: define the workflow, assign ownership, and formalize governance before go-live. We must treat implementation as a diagnostic phase, not just a launch. This means constantly checking for these failure modes and adapting.

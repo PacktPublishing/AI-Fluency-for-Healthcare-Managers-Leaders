@@ -1,0 +1,96 @@
+{
+  "project_info": {
+    "title": "Module 2: Identifying the Right AI Use Cases - Lecture 1: The AI-Appropriateness Framework",
+    "created": 1772213829.4909267,
+    "last_updated": 1772213829.4909275,
+    "total_slides": 7
+  },
+  "slides": [
+    {
+      "id": "slide_1_title",
+      "state": "edit_pending",
+      "pageNum": 1
+    },
+    {
+      "id": "slide_2_challenge",
+      "state": "edit_pending",
+      "pageNum": 2
+    },
+    {
+      "id": "slide_3_diagnostic",
+      "state": "edit_pending",
+      "pageNum": 3
+    },
+    {
+      "id": "slide_4_gates",
+      "state": "edit_pending",
+      "pageNum": 4
+    },
+    {
+      "id": "slide_5_data_trap",
+      "state": "edit_pending",
+      "pageNum": 5
+    },
+    {
+      "id": "slide_6_filter",
+      "state": "edit_pending",
+      "pageNum": 6
+    },
+    {
+      "id": "slide_7_brave_no",
+      "state": "edit_pending",
+      "pageNum": 7
+    }
+  ],
+  "outline": [
+    {
+      "id": "slide_1_title",
+      "title": "Module 2: Identifying the Right AI Use Cases - Lecture 1: The AI-Appropriateness Framework",
+      "summary": "Title slide introducing the module's focus on evaluating AI proposals before committing resources.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_2_challenge",
+      "title": "The Core Leadership Challenge: From \"Promising Pilot\" to \"Defensible Decision\"",
+      "summary": "Addressing the shift from intuitive to framework-based AI approval.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_3_diagnostic",
+      "title": "Framework 1: The Problem Diagnostic — Is it an AI Problem?",
+      "summary": "Categorizing problems into process, data, policy, or people issues before considering AI.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_4_gates",
+      "title": "Framework 2: The AI Readiness Filter — Three Gates of Approval",
+      "summary": "Introducing the Data, Outcome, and Workflow gates that must be met for AI success.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_5_data_trap",
+      "title": "The \"We Have a Lot of Data\" Trap: Volume is Not Readiness",
+      "summary": "Distinguishing between data volume and data quality, accessibility, and representation.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_6_filter",
+      "title": "Framework 3: The 10-Minute AI vs. Non-AI Decision Filter",
+      "summary": "A repeatable logic flow for evaluating any AI proposal quickly and effectively.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_7_brave_no",
+      "title": "When Non-AI is the Braver Decision: The Leadership Act of Saying \"No\"",
+      "summary": "Empowering leaders to recommend against AI when simpler solutions are more appropriate.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    }
+  ]
+}
